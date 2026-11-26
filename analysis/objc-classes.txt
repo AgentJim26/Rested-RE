@@ -1,0 +1,1857 @@
+
+=== HRDocument : None ===
+  properties:
+    request  T@"Request",&,N,Vrequest
+    paramBodyUIChoice  TQ,N,V_paramBodyUIChoice
+  ivars:
+    authPanelController: @"HRAuthorizationWindowController" @104 align=3 size=8
+    exportController: @"HRExportAccessoryViewController" @112 align=3 size=8
+    request: @"Request" @120 align=3 size=8
+    _paramBodyUIChoice: Q @128 align=3 size=8
+  instance methods:
+    init  @16@0:8
+    dealloc  v16@0:8
+    makeWindowControllers  v16@0:8
+    dataOfType:error:  @32@0:8@16^@24
+    readFromData:ofType:error:  c40@0:8@16@24^@32
+    setRequest:  v24@0:8@16
+    observeRequest:  v24@0:8@16
+    deobserveRequest:  v24@0:8@16
+    observeObject:forKeyPaths:withContext:  v40@0:8@16@24@32
+    stopObservingObject:forKeyPaths:  v32@0:8@16@24
+    observeObjects:forKeyPath:withContext:  v40@0:8@16@24@32
+    stopObservingObjects:forKeyPath:  v32@0:8@16@24
+    observeValueForKeyPath:ofObject:change:context:  v48@0:8@16@24@32^v40
+    handleHeadersChange:  v24@0:8@16
+    handleParametersChange:  v24@0:8@16
+    request  @16@0:8
+    paramBodyUIChoice  Q16@0:8
+    setParamBodyUIChoice:  v24@0:8Q16
+  class methods:
+    autosavesInPlace  c16@0:8
+
+=== AFPropertyListRequestOperation : AFHTTPRequestOperation ===
+  properties:
+    responsePropertyList  T@,&,N,V_responsePropertyList
+    propertyListReadOptions  TQ,N,V_propertyListReadOptions
+    propertyListFormat  TQ,N,V_propertyListFormat
+    propertyListError  T@"NSError",&,N,V_propertyListError
+  ivars:
+    _responsePropertyList: @ @24 align=3 size=8
+    _propertyListReadOptions: Q @32 align=3 size=8
+    _propertyListFormat: Q @40 align=3 size=8
+    _propertyListError: @"NSError" @48 align=3 size=8
+  instance methods:
+    initWithRequest:  @24@0:8@16
+    dealloc  v16@0:8
+    responsePropertyList  @16@0:8
+    error  @16@0:8
+    setCompletionBlockWithSuccess:failure:  v32@0:8@?16@?24
+    setResponsePropertyList:  v24@0:8@16
+    propertyListReadOptions  Q16@0:8
+    setPropertyListReadOptions:  v24@0:8Q16
+    propertyListFormat  Q16@0:8
+    setPropertyListFormat:  v24@0:8Q16
+    propertyListError  @16@0:8
+    setPropertyListError:  v24@0:8@16
+  class methods:
+    propertyListRequestOperationWithRequest:success:failure:  @40@0:8@16@?24@?32
+    acceptableContentTypes  @16@0:8
+    canProcessRequest:  c24@0:8@16
+
+=== Request : None ===
+  properties:
+    baseURLString  T@"NSString",&,N,VbaseURLString
+    httpMethod  T@"NSString",&,N,VhttpMethod
+    headers  T@"NSArray",&,N,Vheaders
+    parameters  T@"NSArray",&,N,Vparameters
+    parametersType  Ti,N,VparametersType
+    usingHTTPBody  Tc,N,GisUsingHTTPBody,VusingHTTPBody
+    bodyString  T@"NSString",&,N,VbodyString
+    stringEncoding  TQ,N,VstringEncoding
+    username  T@"NSString",&,N,Vusername
+    password  T@"NSString",&,N,Vpassword
+    followRedirect  Tc,N,GwillFollowRedirects,VfollowRedirect
+    presentBeforeChallenge  Tc,N,GshouldPresentBeforeChallenge,VpresentBeforeChallenge
+    oauthToken  T@"OAuthToken",&,N,VoauthToken
+    handleJSONPCallbacks  Tc,N,VhandleJSONPCallbacks
+    jsonpScript  T@"NSString",&,N,VjsonpScript
+    shouldStorePassword  Tc,N,VshouldStorePassword
+  ivars:
+    baseURLString: @"NSString" @8 align=3 size=8
+    httpMethod: @"NSString" @16 align=3 size=8
+    headers: @"NSMutableArray" @24 align=3 size=8
+    parameters: @"NSMutableArray" @32 align=3 size=8
+    parametersType: i @40 align=2 size=4
+    usingHTTPBody: c @44 align=0 size=1
+    bodyString: @"NSString" @48 align=3 size=8
+    stringEncoding: Q @56 align=3 size=8
+    oauthToken: @"OAuthToken" @64 align=3 size=8
+    username: @"NSString" @72 align=3 size=8
+    password: @"NSString" @80 align=3 size=8
+    shouldStorePassword: c @88 align=0 size=1
+    followRedirect: c @89 align=0 size=1
+    handleJSONPCallbacks: c @90 align=0 size=1
+    jsonpScript: @"NSString" @96 align=3 size=8
+    presentBeforeChallenge: c @104 align=0 size=1
+  instance methods:
+    initWithDictionary:  @24@0:8@16
+    dealloc  v16@0:8
+    shouldAppendParametersToURL  c16@0:8
+    sendableParameters  @16@0:8
+    encodedParametersString:  @20@0:8c16
+    baseURL  @16@0:8
+    trueURL  @16@0:8
+    parametersUsedInURL  @16@0:8
+    pathParameters  @16@0:8
+    queryParameters  @16@0:8
+    prepareHeaderForRequest:  v24@0:8@16
+    isJSONRequest  c16@0:8
+    prepareBodyForRequest:  v24@0:8@16
+    authorizeRequestWithOAuth:  v24@0:8@16
+    preparedURLRequest  @16@0:8
+    computedBodyString  @16@0:8
+    updateBodyString  v16@0:8
+    addHeader:  v24@0:8@16
+    removeHeader:  v24@0:8@16
+    countOfHeaders  Q16@0:8
+    getHeaders:range:  v40@0:8^@16{_NSRange=QQ}24
+    objectInHeadersAtIndex:  @24@0:8Q16
+    insertObject:inHeadersAtIndex:  v32@0:8@16Q24
+    insertHeaders:atIndexes:  v32@0:8@16@24
+    removeObjectFromHeadersAtIndex:  v24@0:8Q16
+    removeHeadersAtIndexes:  v24@0:8@16
+    replaceObjectInHeadersAtIndex:withObject:  v32@0:8Q16@24
+    replaceHeadersAtIndexes:withHeaders:  v32@0:8@16@24
+    addParameter:  v24@0:8@16
+    removeParameter:  v24@0:8@16
+    countOfParameters  Q16@0:8
+    getParameters:range:  v40@0:8^@16{_NSRange=QQ}24
+    objectInParametersAtIndex:  @24@0:8Q16
+    insertObject:inParametersAtIndex:  v32@0:8@16Q24
+    insertParameters:atIndexes:  v32@0:8@16@24
+    removeObjectFromParametersAtIndex:  v24@0:8Q16
+    removeParametersAtIndexes:  v24@0:8@16
+    replaceObjectInParametersAtIndex:withObject:  v32@0:8Q16@24
+    replaceParametersAtIndexes:withParameters:  v32@0:8@16@24
+    baseURLString  @16@0:8
+    setBaseURLString:  v24@0:8@16
+    httpMethod  @16@0:8
+    setHttpMethod:  v24@0:8@16
+    headers  @16@0:8
+    setHeaders:  v24@0:8@16
+    parameters  @16@0:8
+    setParameters:  v24@0:8@16
+    parametersType  i16@0:8
+    setParametersType:  v20@0:8i16
+    isUsingHTTPBody  c16@0:8
+    setUsingHTTPBody:  v20@0:8c16
+    bodyString  @16@0:8
+    setBodyString:  v24@0:8@16
+    stringEncoding  Q16@0:8
+    setStringEncoding:  v24@0:8Q16
+    username  @16@0:8
+    setUsername:  v24@0:8@16
+    password  @16@0:8
+    setPassword:  v24@0:8@16
+    shouldStorePassword  c16@0:8
+    setShouldStorePassword:  v20@0:8c16
+    willFollowRedirects  c16@0:8
+    setFollowRedirect:  v20@0:8c16
+    shouldPresentBeforeChallenge  c16@0:8
+    setPresentBeforeChallenge:  v20@0:8c16
+    oauthToken  @16@0:8
+    setOauthToken:  v24@0:8@16
+    handleJSONPCallbacks  c16@0:8
+    setHandleJSONPCallbacks:  v20@0:8c16
+    jsonpScript  @16@0:8
+    setJsonpScript:  v24@0:8@16
+
+=== NSURLTransformer : None ===
+  instance methods:
+    transformedValue:  @24@0:8@16
+    reverseTransformedValue:  @24@0:8@16
+  class methods:
+    transformedValueClass  #16@0:8
+    allowsReverseTransformation  c16@0:8
+
+=== HRAppDelegate : None ===
+  protocols: NSApplicationDelegate
+  properties:
+    managedObjectContext  T@"NSManagedObjectContext",R,N,V__managedObjectContext
+    managedObjectModel  T@"NSManagedObjectModel",R,N,V__managedObjectModel
+    persistentStoreCoordinator  T@"NSPersistentStoreCoordinator",R,N,V__persistentStoreCoordinator
+    hash  TQ,R
+    superclass  T#,R
+    description  T@"NSString",R,C
+    debugDescription  T@"NSString",R,C
+  ivars:
+    preferencesController: @"HRPreferencesWindowController" @8 align=3 size=8
+    oauthManagerController: @"HROAuthManagerWindowController" @16 align=3 size=8
+    __managedObjectContext: @"NSManagedObjectContext" @24 align=3 size=8
+    __managedObjectModel: @"NSManagedObjectModel" @32 align=3 size=8
+    __persistentStoreCoordinator: @"NSPersistentStoreCoordinator" @40 align=3 size=8
+  instance methods:
+    applicationDidFinishLaunching:  v24@0:8@16
+    dealloc  v16@0:8
+    applicationWillTerminate:  v24@0:8@16
+    applicationShouldTerminate:  Q24@0:8@16
+    saveContext  v16@0:8
+    managedObjectContext  @16@0:8
+    managedObjectModel  @16@0:8
+    persistentStoreCoordinator  @16@0:8
+    applicationDocumentsDirectory  @16@0:8
+    showPreferences:  v24@0:8@16
+    showOAuthTokenManager:  v24@0:8@16
+
+=== AFQueryStringPair : None ===
+  properties:
+    field  T@,&,N,V_field
+    value  T@,&,N,V_value
+  ivars:
+    _field: @ @8 align=3 size=8
+    _value: @ @16 align=3 size=8
+  instance methods:
+    initWithField:value:  @32@0:8@16@24
+    dealloc  v16@0:8
+    URLEncodedStringValueWithEncoding:  @24@0:8Q16
+    field  @16@0:8
+    setField:  v24@0:8@16
+    value  @16@0:8
+    setValue:  v24@0:8@16
+
+=== AFHTTPClient : None ===
+  protocols: NSCoding, NSCopying
+  properties:
+    baseURL  T@"NSURL",&,N,V_baseURL
+    stringEncoding  TQ,N,V_stringEncoding
+    parameterEncoding  Ti,N,V_parameterEncoding
+    operationQueue  T@"NSOperationQueue",&,N,V_operationQueue
+    registeredHTTPOperationClassNames  T@"NSMutableArray",&,N,V_registeredHTTPOperationClassNames
+    defaultHeaders  T@"NSMutableDictionary",&,N,V_defaultHeaders
+  ivars:
+    _parameterEncoding: i @8 align=2 size=4
+    _baseURL: @"NSURL" @16 align=3 size=8
+    _stringEncoding: Q @24 align=3 size=8
+    _registeredHTTPOperationClassNames: @"NSMutableArray" @32 align=3 size=8
+    _defaultHeaders: @"NSMutableDictionary" @40 align=3 size=8
+    _operationQueue: @"NSOperationQueue" @48 align=3 size=8
+  instance methods:
+    initWithBaseURL:  @24@0:8@16
+    dealloc  v16@0:8
+    description  @16@0:8
+    registerHTTPOperationClass:  c24@0:8#16
+    unregisterHTTPOperationClass:  v24@0:8#16
+    defaultValueForHeader:  @24@0:8@16
+    setDefaultHeader:value:  v32@0:8@16@24
+    setAuthorizationHeaderWithUsername:password:  v32@0:8@16@24
+    setAuthorizationHeaderWithToken:  v24@0:8@16
+    clearAuthorizationHeader  v16@0:8
+    requestWithMethod:path:parameters:  @40@0:8@16@24@32
+    multipartFormRequestWithMethod:path:parameters:constructingBodyWithBlock:  @48@0:8@16@24@32@?40
+    HTTPRequestOperationWithRequest:success:failure:  @40@0:8@16@?24@?32
+    enqueueHTTPRequestOperation:  v24@0:8@16
+    cancelAllHTTPOperationsWithMethod:path:  v32@0:8@16@24
+    enqueueBatchOfHTTPRequestOperationsWithRequests:progressBlock:completionBlock:  v40@0:8@16@?24@?32
+    enqueueBatchOfHTTPRequestOperations:progressBlock:completionBlock:  v40@0:8@16@?24@?32
+    getPath:parameters:success:failure:  v48@0:8@16@24@?32@?40
+    postPath:parameters:success:failure:  v48@0:8@16@24@?32@?40
+    putPath:parameters:success:failure:  v48@0:8@16@24@?32@?40
+    deletePath:parameters:success:failure:  v48@0:8@16@24@?32@?40
+    patchPath:parameters:success:failure:  v48@0:8@16@24@?32@?40
+    initWithCoder:  @24@0:8@16
+    encodeWithCoder:  v24@0:8@16
+    copyWithZone:  @24@0:8^{_NSZone=}16
+    baseURL  @16@0:8
+    setBaseURL:  v24@0:8@16
+    stringEncoding  Q16@0:8
+    setStringEncoding:  v24@0:8Q16
+    parameterEncoding  i16@0:8
+    setParameterEncoding:  v20@0:8i16
+    registeredHTTPOperationClassNames  @16@0:8
+    setRegisteredHTTPOperationClassNames:  v24@0:8@16
+    defaultHeaders  @16@0:8
+    setDefaultHeaders:  v24@0:8@16
+    operationQueue  @16@0:8
+    setOperationQueue:  v24@0:8@16
+  class methods:
+    clientWithBaseURL:  @24@0:8@16
+
+=== AFMultipartFormData : None ===
+  protocols: AFMultipartFormData
+  properties:
+    request  T@"NSMutableURLRequest",&,N,V_request
+    stringEncoding  TQ,N,V_stringEncoding
+    outputStream  T@"NSOutputStream",&,N,V_outputStream
+    temporaryFilePath  T@"NSString",C,N,V_temporaryFilePath
+  ivars:
+    _request: @"NSMutableURLRequest" @8 align=3 size=8
+    _stringEncoding: Q @16 align=3 size=8
+    _outputStream: @"NSOutputStream" @24 align=3 size=8
+    _temporaryFilePath: @"NSString" @32 align=3 size=8
+  instance methods:
+    initWithURLRequest:stringEncoding:  @32@0:8@16Q24
+    dealloc  v16@0:8
+    requestByFinalizingMultipartFormData  @16@0:8
+    appendBoundary  v16@0:8
+    appendPartWithHeaders:body:  v32@0:8@16@24
+    appendPartWithFormData:name:  v32@0:8@16@24
+    appendPartWithFileData:name:fileName:mimeType:  v48@0:8@16@24@32@40
+    appendPartWithFileURL:name:error:  c40@0:8@16@24^@32
+    appendString:  v24@0:8@16
+    appendData:  v24@0:8@16
+    request  @16@0:8
+    setRequest:  v24@0:8@16
+    stringEncoding  Q16@0:8
+    setStringEncoding:  v24@0:8Q16
+    outputStream  @16@0:8
+    setOutputStream:  v24@0:8@16
+    temporaryFilePath  @16@0:8
+    setTemporaryFilePath:  v24@0:8@16
+
+=== HRMainSplitViewDelegate : None ===
+  protocols: NSSplitViewDelegate
+  properties:
+    hash  TQ,R
+    superclass  T#,R
+    description  T@"NSString",R,C
+    debugDescription  T@"NSString",R,C
+  instance methods:
+    splitView:canCollapseSubview:  c32@0:8@16@24
+    splitView:constrainSplitPosition:ofSubviewAt:  d40@0:8@16d24q32
+    splitView:constrainMinCoordinate:ofSubviewAt:  d40@0:8@16d24q32
+    splitView:constrainMaxCoordinate:ofSubviewAt:  d40@0:8@16d24q32
+    splitView:shouldAdjustSizeOfSubview:  c32@0:8@16@24
+
+=== HRRequestSplitViewDelegate : None ===
+  protocols: NSSplitViewDelegate
+  properties:
+    requestSplitView  T@"NSSplitView",V_requestSplitView
+    parametersBodySplitView  T@"NSSplitView",V_parametersBodySplitView
+    headersView  T@"NSView",V_headersView
+    parametersView  T@"NSView",V_parametersView
+    bodyView  T@"NSView",V_bodyView
+    hash  TQ,R
+    superclass  T#,R
+    description  T@"NSString",R,C
+    debugDescription  T@"NSString",R,C
+  ivars:
+    _requestSplitView: @"NSSplitView" @8 align=3 size=8
+    _parametersBodySplitView: @"NSSplitView" @16 align=3 size=8
+    _headersView: @"NSView" @24 align=3 size=8
+    _parametersView: @"NSView" @32 align=3 size=8
+    _bodyView: @"NSView" @40 align=3 size=8
+  instance methods:
+    splitView:canCollapseSubview:  c32@0:8@16@24
+    splitView:shouldCollapseSubview:forDoubleClickOnDividerAtIndex:  c40@0:8@16@24q32
+    splitView:constrainSplitPosition:ofSubviewAt:  d40@0:8@16d24q32
+    splitView:constrainMinCoordinate:ofSubviewAt:  d40@0:8@16d24q32
+    splitView:constrainMaxCoordinate:ofSubviewAt:  d40@0:8@16d24q32
+    splitView:shouldAdjustSizeOfSubview:  c32@0:8@16@24
+    splitView:shouldHideDividerAtIndex:  c32@0:8@16q24
+    requestSplitView  @16@0:8
+    setRequestSplitView:  v24@0:8@16
+    parametersBodySplitView  @16@0:8
+    setParametersBodySplitView:  v24@0:8@16
+    headersView  @16@0:8
+    setHeadersView:  v24@0:8@16
+    parametersView  @16@0:8
+    setParametersView:  v24@0:8@16
+    bodyView  @16@0:8
+    setBodyView:  v24@0:8@16
+
+=== HRResponseViewController : None ===
+  properties:
+    request  T@"Request",N,Vrequest
+    operation  T@"HRHTTPRequestOperation",&,N,Voperation
+  ivars:
+    startTime: @"NSDate" @104 align=3 size=8
+    collapse: [3c] @112 align=0 size=3
+    request: @"Request" @120 align=3 size=8
+    operation: @"HRHTTPRequestOperation" @128 align=3 size=8
+  instance methods:
+    initWithNibName:bundle:  @32@0:8@16@24
+    dealloc  v16@0:8
+    webView  @16@0:8
+    setup  v16@0:8
+    webView:didFinishLoadForFrame:  v32@0:8@16@24
+    webView:didStartProvisionalLoadForFrame:  v32@0:8@16@24
+    webView:didFailLoadWithError:forFrame:  v40@0:8@16@24@32
+    webView:didFailProvisionalLoadWithError:forFrame:  v40@0:8@16@24@32
+    windowScriptObject  @16@0:8
+    document  @16@0:8
+    elementWithID:  @24@0:8@16
+    clear  v16@0:8
+    sendRequest  v16@0:8
+    showResponseBody  v16@0:8
+    showCompletedOperation:  v24@0:8@16
+    showRequestMethod:URL:  v32@0:8@16@24
+    showRequestHeaders:  v24@0:8@16
+    showRequestBody:  v24@0:8@16
+    showResponseTime:  v24@0:8d16
+    showResponseHeaders:  v24@0:8@16
+    handleJSONP:script:  v32@0:8@16@24
+    showPrettyImage:type:  v32@0:8@16@24
+    showError:  v24@0:8@16
+    renderHTML  v16@0:8
+    renderHex  v16@0:8
+    renderRESTed  v16@0:8
+    renderPlain  v16@0:8
+    renderXML  v16@0:8
+    renderJSON  v16@0:8
+    show:  v24@0:8@16
+    hide:  v24@0:8@16
+    request  @16@0:8
+    setRequest:  v24@0:8@16
+    operation  @16@0:8
+    setOperation:  v24@0:8@16
+  class methods:
+    isSelectorExcludedFromWebScript:  c24@0:8:16
+    webScriptNameForSelector:  @24@0:8:16
+
+=== AFXMLRequestOperation : AFHTTPRequestOperation ===
+  properties:
+    responseXMLParser  T@"NSXMLParser",&,N,V_responseXMLParser
+    responseXMLDocument  T@"NSXMLDocument",&,N,V_responseXMLDocument
+    XMLError  T@"NSError",&,N,V_XMLError
+  ivars:
+    _responseXMLParser: @"NSXMLParser" @24 align=3 size=8
+    _responseXMLDocument: @"NSXMLDocument" @32 align=3 size=8
+    _XMLError: @"NSError" @40 align=3 size=8
+  instance methods:
+    dealloc  v16@0:8
+    responseXMLParser  @16@0:8
+    responseXMLDocument  @16@0:8
+    error  @16@0:8
+    cancel  v16@0:8
+    setCompletionBlockWithSuccess:failure:  v32@0:8@?16@?24
+    setResponseXMLParser:  v24@0:8@16
+    setResponseXMLDocument:  v24@0:8@16
+    XMLError  @16@0:8
+    setXMLError:  v24@0:8@16
+  class methods:
+    XMLParserRequestOperationWithRequest:success:failure:  @40@0:8@16@?24@?32
+    XMLDocumentRequestOperationWithRequest:success:failure:  @40@0:8@16@?24@?32
+    acceptableContentTypes  @16@0:8
+    canProcessRequest:  c24@0:8@16
+
+=== HRHTTPRequestOperation : AFHTTPRequestOperation ===
+  protocols: NSURLConnectionDataDelegate
+  properties:
+    followRedirects  Tc,N,VfollowRedirects
+    actualSentRequest  T@"NSURLRequest",&,N,VactualSentRequest
+    hash  TQ,R
+    superclass  T#,R
+    description  T@"NSString",R,C
+    debugDescription  T@"NSString",R,C
+  ivars:
+    followRedirects: c @24 align=0 size=1
+    actualSentRequest: @"NSURLRequest" @32 align=3 size=8
+  instance methods:
+    dealloc  v16@0:8
+    connection:willSendRequest:redirectResponse:  @40@0:8@16@24@32
+    followRedirects  c16@0:8
+    setFollowRedirects:  v20@0:8c16
+    actualSentRequest  @16@0:8
+    setActualSentRequest:  v24@0:8@16
+  class methods:
+    operationWithRequest:  @24@0:8@16
+
+=== AFJSONRequestOperation : AFHTTPRequestOperation ===
+  properties:
+    responseJSON  T@,&,N,V_responseJSON
+    JSONError  T@"NSError",&,N,V_JSONError
+  ivars:
+    _responseJSON: @ @24 align=3 size=8
+    _JSONError: @"NSError" @32 align=3 size=8
+  instance methods:
+    dealloc  v16@0:8
+    responseJSON  @16@0:8
+    error  @16@0:8
+    setCompletionBlockWithSuccess:failure:  v32@0:8@?16@?24
+    setResponseJSON:  v24@0:8@16
+    JSONError  @16@0:8
+    setJSONError:  v24@0:8@16
+  class methods:
+    JSONRequestOperationWithRequest:success:failure:  @40@0:8@16@?24@?32
+    acceptableContentTypes  @16@0:8
+    canProcessRequest:  c24@0:8@16
+
+=== HRAuthorizationWindowController : None ===
+  properties:
+    request  T@"Request",N,Vrequest
+    managedObjectContext  T@"NSManagedObjectContext",N,V_managedObjectContext
+  ivars:
+    request: @"Request" @80 align=3 size=8
+    _managedObjectContext: @"NSManagedObjectContext" @88 align=3 size=8
+  instance methods:
+    initWithWindow:  @24@0:8@16
+    windowDidLoad  v16@0:8
+    dealloc  v16@0:8
+    ok:  v24@0:8@16
+    showManageOAuth:  v24@0:8@16
+    request  @16@0:8
+    setRequest:  v24@0:8@16
+    managedObjectContext  @16@0:8
+    setManagedObjectContext:  v24@0:8@16
+
+=== OAuthToken : None ===
+  properties:
+    accessKey  T@"NSString",&,D,N
+    accessSecret  T@"NSString",&,D,N
+    consumerKey  T@"NSString",&,D,N
+    consumerSecret  T@"NSString",&,D,N
+    name  T@"NSString",&,D,N
+    realm  T@"NSString",&,D,N
+    inKeychain  T@"NSNumber",&,D,N
+  instance methods:
+    awakeFromFetch  v16@0:8
+    awakeFromInsert  v16@0:8
+    prepareForDeletion  v16@0:8
+    saveToKeychain  v16@0:8
+    description  @16@0:8
+
+=== GTMOAuthAuthentication : None ===
+  protocols: GTMFetcherAuthorizationProtocol
+  properties:
+    scope  T@"NSString",C,N
+    displayName  T@"NSString",C,N
+    hostedDomain  T@"NSString",C,N
+    domain  T@"NSString",C,N
+    iconURLString  T@"NSString",C,N
+    language  T@"NSString",C,N
+    mobile  T@"NSString",C,N
+    consumerKey  T@"NSString",C,N
+    signatureMethod  T@"NSString",C,N
+    version  T@"NSString",C,N
+    token  T@"NSString",C,N
+    callback  T@"NSString",C,N
+    verifier  T@"NSString",C,N
+    tokenSecret  T@"NSString",C,N
+    callbackConfirmed  T@"NSString",C,N
+    timestamp  T@"NSString",C,N
+    nonce  T@"NSString",C,N
+    realm  T@"NSString",C,N,Vrealm_
+    privateKey  T@"NSString",C,N,VprivateKey_
+    serviceProvider  T@"NSString",C,N
+    userEmail  T@"NSString",C,N
+    userEmailIsVerified  T@"NSString",C,N
+    accessToken  T@"NSString",C,N
+    shouldUseParamsToAuthorize  Tc,N,VshouldUseParamsToAuthorize_
+    canAuthorize  Tc,R,N
+    userData  T@,&,N,VuserData_
+    hash  TQ,R
+    superclass  T#,R
+    description  T@"NSString",R,C
+    debugDescription  T@"NSString",R,C
+    fetcherService  T@"<GTMHTTPFetcherServiceProtocol>"
+  ivars:
+    paramValues_: @"NSMutableDictionary" @8 align=3 size=8
+    realm_: @"NSString" @16 align=3 size=8
+    privateKey_: @"NSString" @24 align=3 size=8
+    timestamp_: @"NSString" @32 align=3 size=8
+    nonce_: @"NSString" @40 align=3 size=8
+    hasAccessToken_: c @48 align=0 size=1
+    shouldUseParamsToAuthorize_: c @49 align=0 size=1
+    userData_: @ @56 align=3 size=8
+  instance methods:
+    initWithSignatureMethod:consumerKey:privateKey:  @40@0:8@16@24@32
+    dealloc  v16@0:8
+    paramsForKeys:request:  @32@0:8@16@24
+    signatureForParams:request:  @32@0:8@16@24
+    normalizedRequestURLStringForRequest:  @24@0:8@16
+    setKeysForResponseDictionary:  v24@0:8@16
+    setKeysForResponseData:  v24@0:8@16
+    setKeysForResponseString:  v24@0:8@16
+    addRequestTokenHeaderToRequest:  v24@0:8@16
+    addRequestTokenParamsToRequest:  v24@0:8@16
+    addAuthorizeTokenHeaderToRequest:  v24@0:8@16
+    addAuthorizeTokenParamsToRequest:  v24@0:8@16
+    addAccessTokenHeaderToRequest:  v24@0:8@16
+    addAccessTokenParamsToRequest:  v24@0:8@16
+    addResourceTokenHeaderToRequest:  v24@0:8@16
+    addResourceTokenParamsToRequest:  v24@0:8@16
+    addParams:toRequest:  v32@0:8@16@24
+    addParamsForKeys:toRequest:  v32@0:8@16@24
+    addAuthorizationHeaderToRequest:forKeys:  v32@0:8@16@24
+    authorizeRequest:  c24@0:8@16
+    canAuthorize  c16@0:8
+    authorizeRequest:delegate:didFinishSelector:  v40@0:8@16@24:32
+    stopAuthorization  v16@0:8
+    isAuthorizingRequest:  c24@0:8@16
+    isAuthorizedRequest:  c24@0:8@16
+    setKeysForPersistenceResponseString:  v24@0:8@16
+    persistenceResponseString  @16@0:8
+    reset  v16@0:8
+    scope  @16@0:8
+    setScope:  v24@0:8@16
+    displayName  @16@0:8
+    setDisplayName:  v24@0:8@16
+    hostedDomain  @16@0:8
+    setHostedDomain:  v24@0:8@16
+    domain  @16@0:8
+    setDomain:  v24@0:8@16
+    iconURLString  @16@0:8
+    setIconURLString:  v24@0:8@16
+    language  @16@0:8
+    setLanguage:  v24@0:8@16
+    mobile  @16@0:8
+    setMobile:  v24@0:8@16
+    signatureMethod  @16@0:8
+    setSignatureMethod:  v24@0:8@16
+    consumerKey  @16@0:8
+    setConsumerKey:  v24@0:8@16
+    token  @16@0:8
+    setToken:  v24@0:8@16
+    callback  @16@0:8
+    setCallback:  v24@0:8@16
+    verifier  @16@0:8
+    setVerifier:  v24@0:8@16
+    serviceProvider  @16@0:8
+    setServiceProvider:  v24@0:8@16
+    userEmail  @16@0:8
+    setUserEmail:  v24@0:8@16
+    userEmailIsVerified  @16@0:8
+    setUserEmailIsVerified:  v24@0:8@16
+    tokenSecret  @16@0:8
+    setTokenSecret:  v24@0:8@16
+    callbackConfirmed  @16@0:8
+    setCallbackConfirmed:  v24@0:8@16
+    version  @16@0:8
+    setVersion:  v24@0:8@16
+    timestamp  @16@0:8
+    setTimestamp:  v24@0:8@16
+    nonce  @16@0:8
+    setNonce:  v24@0:8@16
+    hasAccessToken  c16@0:8
+    setHasAccessToken:  v20@0:8c16
+    accessToken  @16@0:8
+    setAccessToken:  v24@0:8@16
+    realm  @16@0:8
+    setRealm:  v24@0:8@16
+    privateKey  @16@0:8
+    setPrivateKey:  v24@0:8@16
+    shouldUseParamsToAuthorize  c16@0:8
+    setShouldUseParamsToAuthorize:  v20@0:8c16
+    userData  @16@0:8
+    setUserData:  v24@0:8@16
+  class methods:
+    authForInstalledApp  @16@0:8
+    addQueryString:toParams:  v32@0:8@16@24
+    addQueryFromRequest:toParams:  v32@0:8@16@24
+    addBodyFromRequest:toParams:  v32@0:8@16@24
+    paramStringForParams:joiner:shouldQuote:shouldSort:  @40@0:8@16@24c32c36
+    tokenRequestKeys  @16@0:8
+    tokenAuthorizeKeys  @16@0:8
+    tokenAccessKeys  @16@0:8
+    tokenResourceKeys  @16@0:8
+    encodedOAuthParameterForString:  @24@0:8@16
+    unencodedOAuthParameterForString:  @24@0:8@16
+    dictionaryWithResponseString:  @24@0:8@16
+    dictionaryWithResponseData:  @24@0:8@16
+    scopeWithStrings:  @24@0:8@16
+    HMACSHA1HashForConsumerSecret:tokenSecret:body:  @40@0:8@16@24@32
+    stringWithBase64ForData:  @24@0:8@16
+    normalizeQueryString:  @24@0:8@16
+
+=== OAuthParameter : None ===
+  properties:
+    name  T@"NSString",C,N,Vname_
+    value  T@"NSString",C,N,Vvalue_
+  ivars:
+    name_: @"NSString" @8 align=3 size=8
+    value_: @"NSString" @16 align=3 size=8
+  instance methods:
+    dealloc  v16@0:8
+    encodedValue  @16@0:8
+    encodedName  @16@0:8
+    encodedParam  @16@0:8
+    quotedEncodedParam  @16@0:8
+    description  @16@0:8
+    name  @16@0:8
+    setName:  v24@0:8@16
+    value  @16@0:8
+    setValue:  v24@0:8@16
+  class methods:
+    parameterWithName:value:  @32@0:8@16@24
+    sortDescriptors  @16@0:8
+
+=== AFURLConnectionOperation : None ===
+  protocols: NSCoding, NSCopying
+  properties:
+    runLoopModes  T@"NSSet",&,N,V_runLoopModes
+    request  T@"NSURLRequest",&,N,V_request
+    response  T@"NSURLResponse",&,N,V_response
+    error  T@"NSError",&,N,V_error
+    responseData  T@"NSData",&,N,V_responseData
+    responseString  T@"NSString",C,N,V_responseString
+    inputStream  T@"NSInputStream",&,D,N
+    outputStream  T@"NSOutputStream",&,N,V_outputStream
+    state  Ts,N,V_state
+    cancelled  Tc,N,GisCancelled,V_cancelled
+    lock  T@"NSRecursiveLock",&,N,V_lock
+    connection  T@"NSURLConnection",&,N,V_connection
+    totalBytesRead  Tq,N,V_totalBytesRead
+    backgroundTaskIdentifier  T@,N,V_backgroundTaskIdentifier
+    uploadProgress  T@?,C,N,V_uploadProgress
+    downloadProgress  T@?,C,N,V_downloadProgress
+    authenticationAgainstProtectionSpace  T@?,C,N,V_authenticationAgainstProtectionSpace
+    authenticationChallenge  T@?,C,N,V_authenticationChallenge
+    cacheResponse  T@?,C,N,V_cacheResponse
+    redirectResponse  T@?,C,N,V_redirectResponse
+  ivars:
+    _cancelled: c @24 align=0 size=1
+    _state: s @26 align=1 size=2
+    _connection: @"NSURLConnection" @32 align=3 size=8
+    _runLoopModes: @"NSSet" @40 align=3 size=8
+    _request: @"NSURLRequest" @48 align=3 size=8
+    _response: @"NSURLResponse" @56 align=3 size=8
+    _error: @"NSError" @64 align=3 size=8
+    _responseData: @"NSData" @72 align=3 size=8
+    _responseString: @"NSString" @80 align=3 size=8
+    _totalBytesRead: q @88 align=3 size=8
+    _outputStream: @"NSOutputStream" @96 align=3 size=8
+    _backgroundTaskIdentifier: @ @104 align=3 size=8
+    _uploadProgress: @? @112 align=3 size=8
+    _downloadProgress: @? @120 align=3 size=8
+    _authenticationAgainstProtectionSpace: @? @128 align=3 size=8
+    _authenticationChallenge: @? @136 align=3 size=8
+    _cacheResponse: @? @144 align=3 size=8
+    _redirectResponse: @? @152 align=3 size=8
+    _lock: @"NSRecursiveLock" @160 align=3 size=8
+  instance methods:
+    initWithRequest:  @24@0:8@16
+    dealloc  v16@0:8
+    description  @16@0:8
+    setCompletionBlock:  v24@0:8@?16
+    inputStream  @16@0:8
+    setInputStream:  v24@0:8@16
+    setOutputStream:  v24@0:8@16
+    setUploadProgressBlock:  v24@0:8@?16
+    setDownloadProgressBlock:  v24@0:8@?16
+    setAuthenticationAgainstProtectionSpaceBlock:  v24@0:8@?16
+    setAuthenticationChallengeBlock:  v24@0:8@?16
+    setCacheResponseBlock:  v24@0:8@?16
+    setRedirectResponseBlock:  v24@0:8@?16
+    setState:  v20@0:8s16
+    responseString  @16@0:8
+    pause  v16@0:8
+    isPaused  c16@0:8
+    resume  v16@0:8
+    isReady  c16@0:8
+    isExecuting  c16@0:8
+    isFinished  c16@0:8
+    isConcurrent  c16@0:8
+    start  v16@0:8
+    operationDidStart  v16@0:8
+    finish  v16@0:8
+    cancel  v16@0:8
+    cancelConnection  v16@0:8
+    connection:canAuthenticateAgainstProtectionSpace:  c32@0:8@16@24
+    connection:didReceiveAuthenticationChallenge:  v32@0:8@16@24
+    connection:willSendRequest:redirectResponse:  @40@0:8@16@24@32
+    connection:didSendBodyData:totalBytesWritten:totalBytesExpectedToWrite:  v48@0:8@16q24q32q40
+    connection:didReceiveResponse:  v32@0:8@16@24
+    connection:didReceiveData:  v32@0:8@16@24
+    connectionDidFinishLoading:  v24@0:8@16
+    connection:didFailWithError:  v32@0:8@16@24
+    connection:willCacheResponse:  @32@0:8@16@24
+    initWithCoder:  @24@0:8@16
+    encodeWithCoder:  v24@0:8@16
+    copyWithZone:  @24@0:8^{_NSZone=}16
+    state  s16@0:8
+    isCancelled  c16@0:8
+    setCancelled:  v20@0:8c16
+    connection  @16@0:8
+    setConnection:  v24@0:8@16
+    runLoopModes  @16@0:8
+    setRunLoopModes:  v24@0:8@16
+    request  @16@0:8
+    setRequest:  v24@0:8@16
+    response  @16@0:8
+    setResponse:  v24@0:8@16
+    error  @16@0:8
+    setError:  v24@0:8@16
+    responseData  @16@0:8
+    setResponseData:  v24@0:8@16
+    setResponseString:  v24@0:8@16
+    totalBytesRead  q16@0:8
+    setTotalBytesRead:  v24@0:8q16
+    outputStream  @16@0:8
+    backgroundTaskIdentifier  @16@0:8
+    setBackgroundTaskIdentifier:  v24@0:8@16
+    uploadProgress  @?16@0:8
+    setUploadProgress:  v24@0:8@?16
+    downloadProgress  @?16@0:8
+    setDownloadProgress:  v24@0:8@?16
+    authenticationAgainstProtectionSpace  @?16@0:8
+    setAuthenticationAgainstProtectionSpace:  v24@0:8@?16
+    authenticationChallenge  @?16@0:8
+    setAuthenticationChallenge:  v24@0:8@?16
+    cacheResponse  @?16@0:8
+    setCacheResponse:  v24@0:8@?16
+    redirectResponse  @?16@0:8
+    setRedirectResponse:  v24@0:8@?16
+    lock  @16@0:8
+    setLock:  v24@0:8@16
+  class methods:
+    networkRequestThreadEntryPoint:  v24@0:8@16
+    networkRequestThread  @16@0:8
+
+=== GTMHTTPFetcher : None ===
+  properties:
+    mutableRequest  T@"NSMutableURLRequest",&,Vrequest_
+    credential  T@"NSURLCredential",&,Vcredential_
+    proxyCredential  T@"NSURLCredential",&,VproxyCredential_
+    postData  T@"NSData",&,VpostData_
+    postStream  T@"NSInputStream",&,VpostStream_
+    cookieStorageMethod  Tq,D
+    authorizer  T@"<GTMFetcherAuthorizationProtocol>",&,Vauthorizer_
+    service  T@"<GTMHTTPFetcherServiceProtocol>",&,Vservice_
+    serviceHost  T@"NSString",C,VserviceHost_
+    servicePriority  Tq,VservicePriority_
+    thread  T@"NSThread",&,Vthread_
+    delegate  T@,&,Vdelegate_
+    shouldFetchInBackground  Tc,VshouldFetchInBackground_
+    sentDataSelector  T:,VsentDataSel_
+    receivedDataSelector  T:,VreceivedDataSel_
+    sentDataBlock  T@?,C,VsentDataBlock_
+    receivedDataBlock  T@?,C,VreceivedDataBlock_
+    retryEnabled  Tc,D,GisRetryEnabled
+    retrySelector  T:,VretrySel_
+    retryBlock  T@?,C,VretryBlock_
+    maxRetryInterval  Td,D
+    minRetryInterval  Td,D
+    retryFactor  Td,VretryFactor_
+    retryCount  TQ,R,D
+    nextRetryInterval  Td,R,D
+    statusCode  Tq,R,D
+    responseHeaders  T@"NSDictionary",R,&,D
+    response  T@"NSURLResponse",&,Vresponse_
+    downloadedLength  TQ,R,VdownloadedLength_
+    downloadedData  T@"NSData",&,VdownloadedData_
+    downloadPath  T@"NSString",C,VdownloadPath_
+    downloadFileHandle  T@"NSFileHandle",&,VdownloadFileHandle_
+    fetchHistory  T@"<GTMHTTPFetchHistoryProtocol>",&,D
+    userData  T@,&,D
+    properties  T@"NSMutableDictionary",C,D
+    comment  T@"NSString",C,Vcomment_
+    log  T@"NSString",C,Vlog_
+    runLoopModes  T@"NSArray",&,VrunLoopModes_
+    temporaryDownloadPath  T@"NSString",C,VtemporaryDownloadPath_
+    cookieStorage  T@"<GTMCookieStorageProtocol>",&,VcookieStorage_
+    completionBlock  T@?,C,VcompletionBlock_
+  ivars:
+    request_: @"NSMutableURLRequest" @8 align=3 size=8
+    connection_: @"NSURLConnection" @16 align=3 size=8
+    downloadedData_: @"NSMutableData" @24 align=3 size=8
+    downloadPath_: @"NSString" @32 align=3 size=8
+    temporaryDownloadPath_: @"NSString" @40 align=3 size=8
+    downloadFileHandle_: @"NSFileHandle" @48 align=3 size=8
+    downloadedLength_: Q @56 align=3 size=8
+    credential_: @"NSURLCredential" @64 align=3 size=8
+    proxyCredential_: @"NSURLCredential" @72 align=3 size=8
+    postData_: @"NSData" @80 align=3 size=8
+    postStream_: @"NSInputStream" @88 align=3 size=8
+    loggedStreamData_: @"NSMutableData" @96 align=3 size=8
+    response_: @"NSURLResponse" @104 align=3 size=8
+    delegate_: @ @112 align=3 size=8
+    finishedSel_: : @120 align=3 size=8
+    sentDataSel_: : @128 align=3 size=8
+    receivedDataSel_: : @136 align=3 size=8
+    completionBlock_: @? @144 align=3 size=8
+    receivedDataBlock_: @? @152 align=3 size=8
+    sentDataBlock_: @? @160 align=3 size=8
+    retryBlock_: @? @168 align=3 size=8
+    hasConnectionEnded_: c @176 align=0 size=1
+    isCancellingChallenge_: c @177 align=0 size=1
+    isStopNotificationNeeded_: c @178 align=0 size=1
+    shouldFetchInBackground_: c @179 align=0 size=1
+    userData_: @ @184 align=3 size=8
+    properties_: @"NSMutableDictionary" @192 align=3 size=8
+    runLoopModes_: @"NSArray" @200 align=3 size=8
+    fetchHistory_: @"<GTMHTTPFetchHistoryProtocol>" @208 align=3 size=8
+    cookieStorageMethod_: q @216 align=3 size=8
+    cookieStorage_: @"<GTMCookieStorageProtocol>" @224 align=3 size=8
+    authorizer_: @"<GTMFetcherAuthorizationProtocol>" @232 align=3 size=8
+    service_: @"<GTMHTTPFetcherServiceProtocol>" @240 align=3 size=8
+    serviceHost_: @"NSString" @248 align=3 size=8
+    servicePriority_: q @256 align=3 size=8
+    thread_: @"NSThread" @264 align=3 size=8
+    isRetryEnabled_: c @272 align=0 size=1
+    retrySel_: : @280 align=3 size=8
+    retryTimer_: @"NSTimer" @288 align=3 size=8
+    retryCount_: Q @296 align=3 size=8
+    maxRetryInterval_: d @304 align=3 size=8
+    minRetryInterval_: d @312 align=3 size=8
+    retryFactor_: d @320 align=3 size=8
+    lastRetryInterval_: d @328 align=3 size=8
+    hasAttemptedAuthRefresh_: c @336 align=0 size=1
+    comment_: @"NSString" @344 align=3 size=8
+    log_: @"NSString" @352 align=3 size=8
+  instance methods:
+    init  @16@0:8
+    initWithRequest:  @24@0:8@16
+    copyWithZone:  @24@0:8^{_NSZone=}16
+    description  @16@0:8
+    finalize  v16@0:8
+    dealloc  v16@0:8
+    beginFetchWithDelegate:didFinishSelector:  c32@0:8@16:24
+    beginFetchMayDelay:mayAuthorize:  c24@0:8c16c20
+    failToBeginFetchWithError:  v24@0:8@16
+    authorizeRequest  c16@0:8
+    authorizer:request:finishedWithError:  v40@0:8@16@24@32
+    beginFetchWithCompletionHandler:  c24@0:8@?16
+    createTempDownloadFilePathForPath:  @24@0:8@16
+    addCookiesToRequest:  v24@0:8@16
+    isFetching  c16@0:8
+    statusCode  q16@0:8
+    responseHeaders  @16@0:8
+    releaseCallbacks  v16@0:8
+    stopFetchReleasingCallbacks:  v20@0:8c16
+    stopFetching  v16@0:8
+    sendStopNotificationIfNeeded  v16@0:8
+    retryFetch  v16@0:8
+    waitForCompletionWithTimeout:  v24@0:8d16
+    fileManager  @16@0:8
+    connection:willSendRequest:redirectResponse:  @40@0:8@16@24@32
+    connection:didReceiveResponse:  v32@0:8@16@24
+    handleCookiesForResponse:  v24@0:8@16
+    connection:didReceiveAuthenticationChallenge:  v32@0:8@16@24
+    invokeFetchCallbacksWithData:error:  v32@0:8@16@24
+    invokeFetchCallback:target:data:error:  v48@0:8:16@24@32@40
+    invokeSentDataCallback:target:didSendBodyData:totalBytesWritten:totalBytesExpectedToWrite:  v56@0:8:16@24q32q40q48
+    invokeRetryCallback:target:willRetry:error:  c44@0:8:16@24c32@36
+    connection:didSendBodyData:totalBytesWritten:totalBytesExpectedToWrite:  v48@0:8@16q24q32q40
+    connection:didReceiveData:  v32@0:8@16@24
+    statusAfterHandlingNotModifiedError  q16@0:8
+    connectionDidFinishLoading:  v24@0:8@16
+    shouldReleaseCallbacksUponCompletion  c16@0:8
+    connection:didFailWithError:  v32@0:8@16@24
+    logNowWithError:  v24@0:8@16
+    isRetryError:  c24@0:8@16
+    shouldRetryNowForStatus:error:  c32@0:8q16@24
+    beginRetryTimer  v16@0:8
+    primeRetryTimerWithNewTimeInterval:  v24@0:8d16
+    retryTimerFired:  v24@0:8@16
+    destroyRetryTimer  v16@0:8
+    retryCount  Q16@0:8
+    nextRetryInterval  d16@0:8
+    isRetryEnabled  c16@0:8
+    setRetryEnabled:  v20@0:8c16
+    maxRetryInterval  d16@0:8
+    setMaxRetryInterval:  v24@0:8d16
+    minRetryInterval  d16@0:8
+    setMinRetryInterval:  v24@0:8d16
+    cookieStorageMethod  q16@0:8
+    setCookieStorageMethod:  v24@0:8q16
+    fetchHistory  @16@0:8
+    setFetchHistory:  v24@0:8@16
+    userData  @16@0:8
+    setUserData:  v24@0:8@16
+    setProperties:  v24@0:8@16
+    properties  @16@0:8
+    setProperty:forKey:  v32@0:8@16@24
+    propertyForKey:  @24@0:8@16
+    addPropertiesFromDictionary:  v24@0:8@16
+    setCommentWithFormat:  v24@0:8@16
+    mutableRequest  @16@0:8
+    setMutableRequest:  v24@0:8@16
+    credential  @16@0:8
+    setCredential:  v24@0:8@16
+    proxyCredential  @16@0:8
+    setProxyCredential:  v24@0:8@16
+    postData  @16@0:8
+    setPostData:  v24@0:8@16
+    postStream  @16@0:8
+    setPostStream:  v24@0:8@16
+    delegate  @16@0:8
+    setDelegate:  v24@0:8@16
+    authorizer  @16@0:8
+    setAuthorizer:  v24@0:8@16
+    service  @16@0:8
+    setService:  v24@0:8@16
+    serviceHost  @16@0:8
+    setServiceHost:  v24@0:8@16
+    servicePriority  q16@0:8
+    setServicePriority:  v24@0:8q16
+    thread  @16@0:8
+    setThread:  v24@0:8@16
+    sentDataSelector  :16@0:8
+    setSentDataSelector:  v24@0:8:16
+    receivedDataSelector  :16@0:8
+    setReceivedDataSelector:  v24@0:8:16
+    retrySelector  :16@0:8
+    setRetrySelector:  v24@0:8:16
+    retryFactor  d16@0:8
+    setRetryFactor:  v24@0:8d16
+    response  @16@0:8
+    setResponse:  v24@0:8@16
+    downloadedLength  Q16@0:8
+    downloadedData  @16@0:8
+    setDownloadedData:  v24@0:8@16
+    downloadPath  @16@0:8
+    setDownloadPath:  v24@0:8@16
+    temporaryDownloadPath  @16@0:8
+    setTemporaryDownloadPath:  v24@0:8@16
+    downloadFileHandle  @16@0:8
+    setDownloadFileHandle:  v24@0:8@16
+    runLoopModes  @16@0:8
+    setRunLoopModes:  v24@0:8@16
+    comment  @16@0:8
+    setComment:  v24@0:8@16
+    log  @16@0:8
+    setLog:  v24@0:8@16
+    cookieStorage  @16@0:8
+    setCookieStorage:  v24@0:8@16
+    completionBlock  @?16@0:8
+    setCompletionBlock:  v24@0:8@?16
+    sentDataBlock  @?16@0:8
+    setSentDataBlock:  v24@0:8@?16
+    receivedDataBlock  @?16@0:8
+    setReceivedDataBlock:  v24@0:8@?16
+    retryBlock  @?16@0:8
+    setRetryBlock:  v24@0:8@?16
+    shouldFetchInBackground  c16@0:8
+    setShouldFetchInBackground:  v20@0:8c16
+  class methods:
+    fetcherWithRequest:  @24@0:8@16
+    fetcherWithURL:  @24@0:8@16
+    fetcherWithURLString:  @24@0:8@16
+    initialize  v16@0:8
+    staticCookieStorage  @16@0:8
+    doesSupportSentDataCallback  c16@0:8
+    connectionClass  #16@0:8
+    setConnectionClass:  v24@0:8#16
+
+=== MCSMKeychainItem : None ===
+  properties:
+    account  T@"NSString",R,C,Vaccount_
+    attributes  T@"NSDictionary",R,Vattributes_
+    password  T@"NSString",R,C,Vpassword_
+  ivars:
+    account_: @"NSString" @8 align=3 size=8
+    attributes_: @"NSDictionary" @16 align=3 size=8
+    password_: @"NSString" @24 align=3 size=8
+  instance methods:
+    _initWithAccount:attributes:password:error:  @48@0:8@16@24@32^@40
+    description  @16@0:8
+    objectForKeyedSubscript:  @24@0:8@16
+    removeFromKeychainWithError:  c24@0:8^@16
+    account  @16@0:8
+    attributes  @16@0:8
+    password  @16@0:8
+  class methods:
+    lockKeychain  v16@0:8
+    unlockKeychain  v16@0:8
+
+=== MCSMGenericKeychainItem : MCSMKeychainItem ===
+  properties:
+    service  T@"NSString",R,C,Vservice_
+  ivars:
+    service_: @"NSString" @32 align=3 size=8
+  instance methods:
+    _initWithService:account:attributes:password:error:  @56@0:8@16@24@32@40^@48
+    description  @16@0:8
+    removeFromKeychainWithError:  c24@0:8^@16
+    service  @16@0:8
+  class methods:
+    _genericKeychainItemWithService:account:attributes:password:error:  @56@0:8@16@24@32@40^@48
+    genericKeychainItemsForService:attributes:error:  @40@0:8@16@24^@32
+    genericKeychainItemForService:account:attributes:error:  @48@0:8@16@24@32^@40
+    genericKeychainItemWithService:account:attributes:password:error:  @56@0:8@16@24@32@40^@48
+
+=== MCSMInternetKeychainItem : MCSMKeychainItem ===
+  properties:
+    server  T@"NSString",R,C,Vserver_
+    securityDomain  T@"NSString",R,C,VsecurityDomain_
+    path  T@"NSString",R,C,Vpath_
+    port  TQ,R,Vport_
+    protocol  T^v,R,Vprotocol_
+    authenticationType  T^v,R,VauthenticationType_
+  ivars:
+    server_: @"NSString" @32 align=3 size=8
+    securityDomain_: @"NSString" @40 align=3 size=8
+    path_: @"NSString" @48 align=3 size=8
+    port_: Q @56 align=3 size=8
+    protocol_: ^v @64 align=3 size=8
+    authenticationType_: ^v @72 align=3 size=8
+  instance methods:
+    _initWithServer:securityDomain:account:path:port:protocol:authenticationType:attributes:password:error:  @96@0:8@16@24@32@40Q48^v56^v64@72@80^@88
+    dealloc  v16@0:8
+    description  @16@0:8
+    removeFromKeychainWithError:  c24@0:8^@16
+    server  @16@0:8
+    securityDomain  @16@0:8
+    path  @16@0:8
+    port  Q16@0:8
+    protocol  ^v16@0:8
+    authenticationType  ^v16@0:8
+  class methods:
+    _internetKeychainItemWithServer:securityDomain:account:path:port:protocol:authenticationType:attributes:password:error:  @96@0:8@16@24@32@40Q48^v56^v64@72@80^@88
+    internetKeychainItemsForServer:securityDomain:path:port:protocol:authenticationType:attributes:error:  @80@0:8@16@24@32Q40^v48^v56@64^@72
+    internetKeychainItemForServer:securityDomain:account:path:port:protocol:authenticationType:attributes:error:  @88@0:8@16@24@32@40Q48^v56^v64@72^@80
+    internetKeychainItemWithServer:securityDomain:account:path:port:protocol:authenticationType:attributes:password:error:  @96@0:8@16@24@32@40Q48^v56^v64@72@80^@88
+
+=== MCSMApplicationUUIDKeychainItem : MCSMGenericKeychainItem ===
+  properties:
+    UUID  T@"NSString",R,C
+  instance methods:
+    description  @16@0:8
+    UUID  @16@0:8
+  class methods:
+    generateApplicationUUIDKeychainItem  @16@0:8
+    applicationUUIDKeychainItem  @16@0:8
+    applicationUUID  @16@0:8
+
+=== HRExportAccessoryViewController : None ===
+  properties:
+    saveRequest  Tc,N,V_saveRequest
+    saveResponseHeaders  Tc,N,V_saveResponseHeaders
+    saveResponseBody  Tc,N,V_saveResponseBody
+  ivars:
+    _saveRequest: c @100 align=0 size=1
+    _saveResponseHeaders: c @101 align=0 size=1
+    _saveResponseBody: c @102 align=0 size=1
+  instance methods:
+    initWithNibName:bundle:  @32@0:8@16@24
+    saveRequest  c16@0:8
+    setSaveRequest:  v20@0:8c16
+    saveResponseHeaders  c16@0:8
+    setSaveResponseHeaders:  v20@0:8c16
+    saveResponseBody  c16@0:8
+    setSaveResponseBody:  v20@0:8c16
+
+=== HRWindowController : None ===
+  protocols: MGScopeBarDelegate, NSWindowDelegate, NSTextFieldDelegate
+  properties:
+    request  T@"Request",Vrequest
+    findString  T@"NSString",&,N,VfindString
+    headersArrayController  T@"NSArrayController",VheadersArrayController
+    parametersArrayController  T@"NSArrayController",VparametersArrayController
+    requestView  T@"WebView",VrequestView
+    mainSplitView  T@"NSSplitView",V_mainSplitView
+    requestSplitView  T@"NSSplitView",VrequestSplitView
+    textView  T@"NSTextView",V_textView
+    headersView  T@"NSView",VheadersView
+    parametersView  T@"NSView",VparametersView
+    bodyView  T@"NSView",VbodyView
+    splitViewToggle  T@"NSSegmentedControl",VsplitViewToggle
+    responseSideView  T@"NSView",VresponseSideView
+    responseViewController  T@"HRResponseViewController",&,N,VresponseViewController
+    urlField  T@"NSTextField",N,VurlField
+    parametersBodySplitView  T@"NSSplitView",V_parametersBodySplitView
+    hash  TQ,R
+    superclass  T#,R
+    description  T@"NSString",R,C
+    debugDescription  T@"NSString",R,C
+  ivars:
+    exportController: @"HRExportAccessoryViewController" @80 align=3 size=8
+    authPanelController: @"HRAuthorizationWindowController" @88 align=3 size=8
+    advancedPanelController: @"HRAdvancedPropertiesWindowController" @96 align=3 size=8
+    searchField: @"NSSearchField" @104 align=3 size=8
+    accessoryView: @"NSView" @112 align=3 size=8
+    scopeBar: @"MGScopeBar" @120 align=3 size=8
+    semaphore: ^{dispatch_semaphore_s=} @128 align=3 size=8
+    searching: c @136 align=0 size=1
+    showingFind: c @137 align=0 size=1
+    request: @"Request" @144 align=3 size=8
+    findString: @"NSString" @152 align=3 size=8
+    requestSplitView: @"NSSplitView" @160 align=3 size=8
+    headersArrayController: @"NSArrayController" @168 align=3 size=8
+    parametersArrayController: @"NSArrayController" @176 align=3 size=8
+    requestView: @"WebView" @184 align=3 size=8
+    headersView: @"NSView" @192 align=3 size=8
+    parametersView: @"NSView" @200 align=3 size=8
+    bodyView: @"NSView" @208 align=3 size=8
+    responseSideView: @"NSView" @216 align=3 size=8
+    splitViewToggle: @"NSSegmentedControl" @224 align=3 size=8
+    urlField: @"NSTextField" @232 align=3 size=8
+    responseViewController: @"HRResponseViewController" @240 align=3 size=8
+    _mainSplitView: @"NSSplitView" @248 align=3 size=8
+    _textView: @"NSTextView" @256 align=3 size=8
+    _parametersBodySplitView: @"NSSplitView" @264 align=3 size=8
+  instance methods:
+    initWithWindow:  @24@0:8@16
+    dealloc  v16@0:8
+    windowDidLoad  v16@0:8
+    observeValueForKeyPath:ofObject:change:context:  v48@0:8@16@24@32^v40
+    saveLastSentRequest:  v24@0:8@16
+    sendRequest:  v24@0:8@16
+    showAuthorizationPanel:  v24@0:8@16
+    showAdvancedPanel:  v24@0:8@16
+    sheetDidEnd:returnCode:contextInfo:  v40@0:8@16q24^v32
+    handleHeaders:  v24@0:8@16
+    handleParameters:  v24@0:8@16
+    toggleSplit:  v24@0:8@16
+    windowWillResize:toSize:  {CGSize=dd}40@0:8@16{CGSize=dd}24
+    HRDocument  @16@0:8
+    tableView:willDisplayCell:forTableColumn:row:  v48@0:8@16@24@32q40
+    comboBoxCell:objectValueForItemAtIndex:  @32@0:8@16q24
+    numberOfItemsInComboBoxCell:  q24@0:8@16
+    doFindPanelActions:  v24@0:8@16
+    performFindPanelAction:  v24@0:8@16
+    removeFindPanel:  v24@0:8@16
+    updateFilter:  v24@0:8@16
+    goThroughResults:  v24@0:8@16
+    searchForNext  v16@0:8
+    searchForPrevious  v16@0:8
+    refresh  v16@0:8
+    control:textView:doCommandBySelector:  c40@0:8@16@24:32
+    numberOfGroupsInScopeBar:  i24@0:8@16
+    scopeBar:itemIdentifiersForGroup:  @28@0:8@16i24
+    scopeBar:labelForGroup:  @28@0:8@16i24
+    scopeBar:titleOfItem:inGroup:  @36@0:8@16@24i32
+    webView:validateUserInterfaceItem:defaultValidation:  c36@0:8@16@24c32
+    webView:doCommandBySelector:  c32@0:8@16:24
+    scopeBar:selectionModeForGroup:  i28@0:8@16i24
+    scopeBar:showSeparatorBeforeGroup:  c28@0:8@16i24
+    scopeBar:imageForItem:inGroup:  @36@0:8@16@24i32
+    accessoryViewForScopeBar:  @24@0:8@16
+    scopeBar:selectedStateChanged:forItem:inGroup:  v40@0:8@16c24@28i36
+    resetCookies:  v24@0:8@16
+    selectURLField:  v24@0:8@16
+    request  @16@0:8
+    setRequest:  v24@0:8@16
+    findString  @16@0:8
+    setFindString:  v24@0:8@16
+    requestSplitView  @16@0:8
+    setRequestSplitView:  v24@0:8@16
+    headersArrayController  @16@0:8
+    setHeadersArrayController:  v24@0:8@16
+    parametersArrayController  @16@0:8
+    setParametersArrayController:  v24@0:8@16
+    requestView  @16@0:8
+    setRequestView:  v24@0:8@16
+    headersView  @16@0:8
+    setHeadersView:  v24@0:8@16
+    parametersView  @16@0:8
+    setParametersView:  v24@0:8@16
+    bodyView  @16@0:8
+    setBodyView:  v24@0:8@16
+    responseSideView  @16@0:8
+    setResponseSideView:  v24@0:8@16
+    splitViewToggle  @16@0:8
+    setSplitViewToggle:  v24@0:8@16
+    urlField  @16@0:8
+    setUrlField:  v24@0:8@16
+    responseViewController  @16@0:8
+    setResponseViewController:  v24@0:8@16
+    mainSplitView  @16@0:8
+    setMainSplitView:  v24@0:8@16
+    textView  @16@0:8
+    setTextView:  v24@0:8@16
+    parametersBodySplitView  @16@0:8
+    setParametersBodySplitView:  v24@0:8@16
+  class methods:
+    initialize  v16@0:8
+
+=== HRPreferencesWindowController : None ===
+  properties:
+    defaultResponseSegmentControl  T@"NSSegmentedControl",V_defaultResponseSegmentControl
+  ivars:
+    _defaultResponseSegmentControl: @"NSSegmentedControl" @80 align=3 size=8
+  instance methods:
+    initWithWindow:  @24@0:8@16
+    windowDidLoad  v16@0:8
+    setResponseUI:  v24@0:8@16
+    defaultResponseSegmentControl  @16@0:8
+    setDefaultResponseSegmentControl:  v24@0:8@16
+
+=== HROAuthManagerWindowController : None ===
+  properties:
+    managedObjectContext  T@"NSManagedObjectContext",N,V_managedObjectContext
+    tokenArrayController  T@"NSArrayController",VtokenArrayController
+    addTokenPanel  T@"NSPanel",VaddTokenPanel
+    tabView  T@"NSTabView",VtabView
+    knownCredentialsForm  T@"NSForm",VknownCredentialsForm
+    acquireCredentialsForm  T@"NSForm",VacquireCredentialsForm
+    acquireButton  T@"NSButton",VacquireButton
+  ivars:
+    token: @"NSMutableDictionary" @80 align=3 size=8
+    tokenArrayController: @"NSArrayController" @88 align=3 size=8
+    addTokenPanel: @"NSPanel" @96 align=3 size=8
+    tabView: @"NSTabView" @104 align=3 size=8
+    knownCredentialsForm: @"NSForm" @112 align=3 size=8
+    acquireCredentialsForm: @"NSForm" @120 align=3 size=8
+    acquireButton: @"NSButton" @128 align=3 size=8
+    _managedObjectContext: @"NSManagedObjectContext" @136 align=3 size=8
+  instance methods:
+    initWithWindow:  @24@0:8@16
+    dealloc  v16@0:8
+    windowDidLoad  v16@0:8
+    handleKeys:  v24@0:8@16
+    sheetDidEnd:returnCode:contextInfo:  v40@0:8@16q24^v32
+    resetAddTokenWindow  v16@0:8
+    saveKnownCredentials:  v24@0:8@16
+    requestToken:  v24@0:8@16
+    authorize:  v24@0:8@16
+    accessToken:  v24@0:8@16
+    cancel:  v24@0:8@16
+    tokenArrayController  @16@0:8
+    setTokenArrayController:  v24@0:8@16
+    addTokenPanel  @16@0:8
+    setAddTokenPanel:  v24@0:8@16
+    tabView  @16@0:8
+    setTabView:  v24@0:8@16
+    knownCredentialsForm  @16@0:8
+    setKnownCredentialsForm:  v24@0:8@16
+    acquireCredentialsForm  @16@0:8
+    setAcquireCredentialsForm:  v24@0:8@16
+    acquireButton  @16@0:8
+    setAcquireButton:  v24@0:8@16
+    managedObjectContext  @16@0:8
+    setManagedObjectContext:  v24@0:8@16
+
+=== GTMOAuthWindowController : None ===
+  properties:
+    keychainCheckbox  T@"NSButton",N,VkeychainCheckbox_
+    webView  T@"WebView",N,VwebView_
+    webCloseButton  T@"NSButton",N,VwebCloseButton_
+    webBackButton  T@"NSButton",N,VwebBackButton_
+    keychainApplicationServiceName  T@"NSString",C,N,VkeychainApplicationServiceName_
+    displayName  T@"NSString",C,N
+    initialHTMLString  T@"NSString",C,N,VinitialHTMLString_
+    networkLossTimeoutInterval  Td,N
+    externalRequestSelector  T:,N,VexternalRequestSelector_
+    authentication  T@"GTMOAuthAuthentication",R,&,N
+    signIn  T@"GTMOAuthSignIn",R,&,N,VsignIn_
+    userData  T@,&,N,VuserData_
+    initialRequest  T@"NSURLRequest",C,N,VinitialRequest_
+  ivars:
+    keychainCheckbox_: @"NSButton" @80 align=3 size=8
+    webView_: @"WebView" @88 align=3 size=8
+    webCloseButton_: @"NSButton" @96 align=3 size=8
+    webBackButton_: @"NSButton" @104 align=3 size=8
+    signIn_: @"GTMOAuthSignIn" @112 align=3 size=8
+    initialRequest_: @"NSURLRequest" @120 align=3 size=8
+    cookieStorage_: @"GTMCookieStorage" @128 align=3 size=8
+    delegate_: @ @136 align=3 size=8
+    finishedSelector_: : @144 align=3 size=8
+    completionBlock_: @? @152 align=3 size=8
+    externalRequestSelector_: : @160 align=3 size=8
+    isWindowShown_: c @168 align=0 size=1
+    hasDoneFinalRedirect_: c @169 align=0 size=1
+    hasCalledFinished_: c @170 align=0 size=1
+    sheetModalForWindow_: @"NSWindow" @176 align=3 size=8
+    keychainApplicationServiceName_: @"NSString" @184 align=3 size=8
+    initialHTMLString_: @"NSString" @192 align=3 size=8
+    userData_: @ @200 align=3 size=8
+  instance methods:
+    initWithScope:language:appServiceName:resourceBundle:  @48@0:8@16@24@32@40
+    initWithScope:language:requestTokenURL:authorizeTokenURL:accessTokenURL:authentication:appServiceName:resourceBundle:  @80@0:8@16@24@32@40@48@56@64@72
+    dealloc  v16@0:8
+    awakeFromNib  v16@0:8
+    signInCommonForWindow:  v24@0:8@16
+    signInSheetModalForWindow:delegate:finishedSelector:  v40@0:8@16@24:32
+    signInSheetModalForWindow:completionHandler:  v32@0:8@16@?24
+    cancelSigningIn  v16@0:8
+    closeWindow:  v24@0:8@16
+    signIn:displayRequest:  v32@0:8@16@24
+    destroyWindow  v16@0:8
+    handlePrematureWindowClose  v16@0:8
+    sheetDidEnd:returnCode:contextInfo:  v40@0:8@16q24^v32
+    signIn:finishedWithAuth:error:  v40@0:8@16@24@32
+    webView:resource:willSendRequest:redirectResponse:fromDataSource:  @56@0:8@16@24@32@40@48
+    webView:resource:didReceiveResponse:fromDataSource:  v48@0:8@16@24@32@40
+    windowWillClose:  v24@0:8@16
+    webView:decidePolicyForNewWindowAction:request:newFrameName:decisionListener:  v56@0:8@16@24@32@40@48
+    handleCookiesForResponse:  v24@0:8@16
+    addCookiesToRequest:  @24@0:8@16
+    setDisplayName:  v24@0:8@16
+    displayName  @16@0:8
+    authentication  @16@0:8
+    setNetworkLossTimeoutInterval:  v24@0:8d16
+    networkLossTimeoutInterval  d16@0:8
+    shouldUseKeychain  c16@0:8
+    keychainCheckbox  @16@0:8
+    setKeychainCheckbox:  v24@0:8@16
+    webView  @16@0:8
+    setWebView:  v24@0:8@16
+    webCloseButton  @16@0:8
+    setWebCloseButton:  v24@0:8@16
+    webBackButton  @16@0:8
+    setWebBackButton:  v24@0:8@16
+    initialRequest  @16@0:8
+    setInitialRequest:  v24@0:8@16
+    keychainApplicationServiceName  @16@0:8
+    setKeychainApplicationServiceName:  v24@0:8@16
+    initialHTMLString  @16@0:8
+    setInitialHTMLString:  v24@0:8@16
+    externalRequestSelector  :16@0:8
+    setExternalRequestSelector:  v24@0:8:16
+    signIn  @16@0:8
+    userData  @16@0:8
+    setUserData:  v24@0:8@16
+  class methods:
+    authNibName  @16@0:8
+    revokeTokenForGoogleAuthentication:  v24@0:8@16
+    prefsKeyForName:  @24@0:8@16
+    saveParamsToKeychainForName:authentication:  c32@0:8@16@24
+    removeParamsFromKeychainForName:  c24@0:8@16
+    authForGoogleFromKeychainForName:  @24@0:8@16
+    authForGoogleFromKeychainForName:consumerKey:privateKey:  @40@0:8@16@24@32
+    authorizeFromKeychainForName:authentication:  c32@0:8@16@24
+
+=== GTMCookieStorage : None ===
+  protocols: GTMCookieStorageProtocol
+  properties:
+    hash  TQ,R
+    superclass  T#,R
+    description  T@"NSString",R,C
+    debugDescription  T@"NSString",R,C
+  ivars:
+    cookies_: @"NSMutableArray" @8 align=3 size=8
+  instance methods:
+    init  @16@0:8
+    dealloc  v16@0:8
+    setCookies:  v24@0:8@16
+    deleteCookie:  v24@0:8@16
+    cookiesForURL:  @24@0:8@16
+    cookieMatchingCookie:  @24@0:8@16
+    removeExpiredCookies  v16@0:8
+    removeAllCookies  v16@0:8
+
+=== GTMCachedURLResponse : None ===
+  properties:
+    response  T@"NSURLResponse",R,Vresponse_
+    data  T@"NSData",R,Vdata_
+    useDate  T@"NSDate",&,VuseDate_
+    reservationDate  T@"NSDate",&,VreservationDate_
+  ivars:
+    response_: @"NSURLResponse" @8 align=3 size=8
+    data_: @"NSData" @16 align=3 size=8
+    useDate_: @"NSDate" @24 align=3 size=8
+    reservationDate_: @"NSDate" @32 align=3 size=8
+  instance methods:
+    initWithResponse:data:  @32@0:8@16@24
+    dealloc  v16@0:8
+    description  @16@0:8
+    compareUseDate:  q24@0:8@16
+    response  @16@0:8
+    data  @16@0:8
+    reservationDate  @16@0:8
+    setReservationDate:  v24@0:8@16
+    useDate  @16@0:8
+    setUseDate:  v24@0:8@16
+
+=== GTMURLCache : None ===
+  properties:
+    memoryCapacity  TQ,D
+  ivars:
+    responses_: @"NSMutableDictionary" @8 align=3 size=8
+    memoryCapacity_: Q @16 align=3 size=8
+    totalDataSize_: Q @24 align=3 size=8
+    reservationInterval_: d @32 align=3 size=8
+  instance methods:
+    init  @16@0:8
+    initWithMemoryCapacity:  @24@0:8Q16
+    dealloc  v16@0:8
+    description  @16@0:8
+    pruneCacheResponses  v16@0:8
+    storeCachedResponse:forRequest:  v32@0:8@16@24
+    cachedResponseForRequest:  @24@0:8@16
+    removeCachedResponseForRequest:  v24@0:8@16
+    removeAllCachedResponses  v16@0:8
+    memoryCapacity  Q16@0:8
+    setMemoryCapacity:  v24@0:8Q16
+    setReservationInterval:  v24@0:8d16
+    responses  @16@0:8
+    totalDataSize  Q16@0:8
+
+=== GTMHTTPFetchHistory : None ===
+  protocols: GTMHTTPFetchHistoryProtocol
+  properties:
+    shouldRememberETags  Tc,D
+    shouldCacheETaggedData  Tc,D
+    memoryCapacity  TQ,D
+    cookieStorage  T@"GTMCookieStorage",&,VcookieStorage_
+    hash  TQ,R
+    superclass  T#,R
+    description  T@"NSString",R,C
+    debugDescription  T@"NSString",R,C
+  ivars:
+    etaggedDataCache_: @"GTMURLCache" @8 align=3 size=8
+    shouldRememberETags_: c @16 align=0 size=1
+    shouldCacheETaggedData_: c @17 align=0 size=1
+    cookieStorage_: @"GTMCookieStorage" @24 align=3 size=8
+  instance methods:
+    init  @16@0:8
+    initWithMemoryCapacity:shouldCacheETaggedData:  @28@0:8Q16c24
+    dealloc  v16@0:8
+    updateRequest:isHTTPGet:  v28@0:8@16c24
+    updateFetchHistoryWithRequest:response:downloadedData:  v40@0:8@16@24@32
+    cachedETagForRequest:  @24@0:8@16
+    cachedDataForRequest:  @24@0:8@16
+    removeCachedDataForRequest:  v24@0:8@16
+    clearETaggedDataCache  v16@0:8
+    clearHistory  v16@0:8
+    removeAllCookies  v16@0:8
+    shouldRememberETags  c16@0:8
+    setShouldRememberETags:  v20@0:8c16
+    shouldCacheETaggedData  c16@0:8
+    setShouldCacheETaggedData:  v20@0:8c16
+    memoryCapacity  Q16@0:8
+    setMemoryCapacity:  v24@0:8Q16
+    cookieStorage  @16@0:8
+    setCookieStorage:  v24@0:8@16
+
+=== AFImageRequestOperation : AFHTTPRequestOperation ===
+  properties:
+    responseImage  T@"NSImage",&,N,V_responseImage
+  ivars:
+    _responseImage: @"NSImage" @24 align=3 size=8
+  instance methods:
+    initWithRequest:  @24@0:8@16
+    dealloc  v16@0:8
+    responseImage  @16@0:8
+    setCompletionBlockWithSuccess:failure:  v32@0:8@?16@?24
+    setResponseImage:  v24@0:8@16
+  class methods:
+    imageRequestOperationWithRequest:success:  @32@0:8@16@?24
+    imageRequestOperationWithRequest:imageProcessingBlock:success:failure:  @48@0:8@16@?24@?32@?40
+    acceptableContentTypes  @16@0:8
+    canProcessRequest:  c24@0:8@16
+
+=== GTMOAuthSignIn : None ===
+  properties:
+    delegate  T@,&,N,Vdelegate_
+    authentication  T@"GTMOAuthAuthentication",&,N,Vauth_
+    userData  T@,&,N,VuserData_
+    requestTokenURL  T@"NSURL",&,N,VrequestURL_
+    authorizeTokenURL  T@"NSURL",&,N,VauthorizeURL_
+    accessTokenURL  T@"NSURL",&,N,VaccessURL_
+    shouldFetchGoogleUserInfo  Tc,N,VshouldFetchGoogleUserInfo_
+    fetcherService  T@"<GTMHTTPFetcherServiceProtocol>",&,N,VfetcherService_
+    networkLossTimeoutInterval  Td,N,VnetworkLossTimeoutInterval_
+  ivars:
+    auth_: @"GTMOAuthAuthentication" @8 align=3 size=8
+    requestURL_: @"NSURL" @16 align=3 size=8
+    authorizeURL_: @"NSURL" @24 align=3 size=8
+    accessURL_: @"NSURL" @32 align=3 size=8
+    delegate_: @ @40 align=3 size=8
+    webRequestSelector_: : @48 align=3 size=8
+    finishedSelector_: : @56 align=3 size=8
+    fetcherService_: @"<GTMHTTPFetcherServiceProtocol>" @64 align=3 size=8
+    pendingFetcher_: @"GTMHTTPFetcher" @72 align=3 size=8
+    shouldFetchGoogleUserInfo_: c @80 align=0 size=1
+    reachabilityRef_: ^{__SCNetworkReachability=} @88 align=3 size=8
+    networkLossTimer_: @"NSTimer" @96 align=3 size=8
+    networkLossTimeoutInterval_: d @104 align=3 size=8
+    hasNotifiedNetworkLoss_: c @112 align=0 size=1
+    userData_: @ @120 align=3 size=8
+  instance methods:
+    initWithGoogleAuthenticationForScope:language:delegate:webRequestSelector:finishedSelector:  @56@0:8@16@24@32:40:48
+    initWithAuthentication:requestTokenURL:authorizeTokenURL:accessTokenURL:delegate:webRequestSelector:finishedSelector:  @72@0:8@16@24@32@40@48:56:64
+    dealloc  v16@0:8
+    fetcherWithRequest:  @24@0:8@16
+    cancelSigningIn  v16@0:8
+    startSigningIn  c16@0:8
+    requestFetcher:finishedWithData:error:  v40@0:8@16@24@32
+    startWebRequest  v16@0:8
+    windowWasClosed  v16@0:8
+    closeTheWindow  v16@0:8
+    requestRedirectedToRequest:  c24@0:8@16
+    accessFetcher:finishedWithData:error:  v40@0:8@16@24@32
+    fetchGoogleUserInfo  v16@0:8
+    infoFetcher:finishedWithData:error:  v40@0:8@16@24@32
+    invokeFinalCallbackWithError:  v24@0:8@16
+    notifyFetchIsRunning:type:  v28@0:8c16@20
+    startReachabilityCheck  v16@0:8
+    destroyUnreachabilityTimer  v16@0:8
+    reachabilityTarget:changedFlags:  v28@0:8^{__SCNetworkReachability=}16I24
+    reachabilityTimerFired:  v24@0:8@16
+    stopReachabilityCheck  v16@0:8
+    pendingFetcher  @16@0:8
+    setPendingFetcher:fetchType:  v32@0:8@16@24
+    delegate  @16@0:8
+    setDelegate:  v24@0:8@16
+    authentication  @16@0:8
+    setAuthentication:  v24@0:8@16
+    fetcherService  @16@0:8
+    setFetcherService:  v24@0:8@16
+    userData  @16@0:8
+    setUserData:  v24@0:8@16
+    requestTokenURL  @16@0:8
+    setRequestTokenURL:  v24@0:8@16
+    authorizeTokenURL  @16@0:8
+    setAuthorizeTokenURL:  v24@0:8@16
+    accessTokenURL  @16@0:8
+    setAccessTokenURL:  v24@0:8@16
+    shouldFetchGoogleUserInfo  c16@0:8
+    setShouldFetchGoogleUserInfo:  v20@0:8c16
+    networkLossTimeoutInterval  d16@0:8
+    setNetworkLossTimeoutInterval:  v24@0:8d16
+  class methods:
+    revokeTokenForGoogleAuthentication:  v24@0:8@16
+
+=== JKArray : None ===
+  protocols: NSCopying, NSMutableCopying, NSFastEnumeration
+  ivars:
+    objects: ^@ @8 align=3 size=8
+    count: Q @16 align=3 size=8
+    capacity: Q @24 align=3 size=8
+    mutations: Q @32 align=3 size=8
+  instance methods:
+    dealloc  v16@0:8
+    count  Q16@0:8
+    getObjects:range:  v40@0:8^@16{_NSRange=QQ}24
+    objectAtIndex:  @24@0:8Q16
+    countByEnumeratingWithState:objects:count:  Q40@0:8^{?=Q^@^Q[5Q]}16^@24Q32
+    insertObject:atIndex:  v32@0:8@16Q24
+    removeObjectAtIndex:  v24@0:8Q16
+    replaceObjectAtIndex:withObject:  v32@0:8Q16@24
+    copyWithZone:  @24@0:8^{_NSZone=}16
+    mutableCopyWithZone:  @24@0:8^{_NSZone=}16
+  class methods:
+    allocWithZone:  @24@0:8^{_NSZone=}16
+
+=== JKDictionaryEnumerator : None ===
+  ivars:
+    collection: @ @8 align=3 size=8
+    nextObject: Q @16 align=3 size=8
+  instance methods:
+    initWithJKDictionary:  @24@0:8@16
+    dealloc  v16@0:8
+    allObjects  @16@0:8
+    nextObject  @16@0:8
+
+=== JKDictionary : None ===
+  protocols: NSCopying, NSMutableCopying, NSFastEnumeration
+  ivars:
+    count: Q @8 align=3 size=8
+    capacity: Q @16 align=3 size=8
+    mutations: Q @24 align=3 size=8
+    entry: ^{JKHashTableEntry=Q@@} @32 align=3 size=8
+  instance methods:
+    dealloc  v16@0:8
+    count  Q16@0:8
+    objectForKey:  @24@0:8@16
+    getObjects:andKeys:  v32@0:8^@16^@24
+    countByEnumeratingWithState:objects:count:  Q40@0:8^{?=Q^@^Q[5Q]}16^@24Q32
+    keyEnumerator  @16@0:8
+    setObject:forKey:  v32@0:8@16@24
+    removeObjectForKey:  v24@0:8@16
+    copyWithZone:  @24@0:8^{_NSZone=}16
+    mutableCopyWithZone:  @24@0:8^{_NSZone=}16
+  class methods:
+    allocWithZone:  @24@0:8^{_NSZone=}16
+
+=== JSONDecoder : None ===
+  ivars:
+    parseState: ^{JKParseState=Q{JKConstBuffer={JKConstPtrRange=*Q}}QQQQQQ{JKParseToken={JKConstPtrRange=*Q}Q{JKTokenValue={JKConstPtrRange=*Q}QQ(?=qQd)^{JKTokenCacheItem}}{JKManagedBuffer={JKPtrRange=*Q}QQ}}{JKObjectStack=^^v^^v^QQQQQ}{JKTokenCache=^{JKTokenCacheItem}QI[1024C]}{JKObjCImpCache=#^?^?}@ic} @8 align=3 size=8
+  instance methods:
+    init  @16@0:8
+    initWithParseOptions:  @24@0:8Q16
+    dealloc  v16@0:8
+    clearCache  v16@0:8
+    parseUTF8String:length:  @32@0:8r*16Q24
+    parseUTF8String:length:error:  @40@0:8r*16Q24^@32
+    parseJSONData:  @24@0:8@16
+    parseJSONData:error:  @32@0:8@16^@24
+    objectWithUTF8String:length:  @32@0:8r*16Q24
+    objectWithUTF8String:length:error:  @40@0:8r*16Q24^@32
+    objectWithData:  @24@0:8@16
+    objectWithData:error:  @32@0:8@16^@24
+    mutableObjectWithUTF8String:length:  @32@0:8r*16Q24
+    mutableObjectWithUTF8String:length:error:  @40@0:8r*16Q24^@32
+    mutableObjectWithData:  @24@0:8@16
+    mutableObjectWithData:error:  @32@0:8@16^@24
+  class methods:
+    decoder  @16@0:8
+    decoderWithParseOptions:  @24@0:8Q16
+
+=== JKSerializer : None ===
+  ivars:
+    encodeState: ^{JKEncodeState={JKManagedBuffer={JKPtrRange=*Q}QQ}{JKManagedBuffer={JKPtrRange=*Q}QQ}Q{JKFastClassLookup=^v^v^v^v^v}[1024{JKEncodeCache=@QQ}]QQQ@@:^?@?} @8 align=3 size=8
+  instance methods:
+    serializeObject:options:encodeOption:block:delegate:selector:error:  @72@0:8@16Q24Q32@?40@48:56^@64
+    releaseState  v16@0:8
+    dealloc  v16@0:8
+  class methods:
+    serializeObject:options:encodeOption:block:delegate:selector:error:  @72@0:8@16Q24Q32@?40@48:56^@64
+
+=== MGScopeBar : None ===
+  properties:
+    delegate  T@"<MGScopeBarDelegate>"
+  ivars:
+    delegate: @"<MGScopeBarDelegate>" @152 align=3 size=8
+    _separatorPositions: @"NSMutableArray" @160 align=3 size=8
+    _groups: @"NSMutableArray" @168 align=3 size=8
+    _accessoryView: @"NSView" @176 align=3 size=8
+    _identifiers: @"NSMutableDictionary" @184 align=3 size=8
+    _selectedItems: @"NSMutableArray" @192 align=3 size=8
+    _lastWidth: f @200 align=2 size=4
+    _firstCollapsedGroup: q @208 align=3 size=8
+    _totalGroupsWidthForPopups: f @216 align=2 size=4
+    _totalGroupsWidth: f @220 align=2 size=4
+    _smartResizeEnabled: c @224 align=0 size=1
+  instance methods:
+    initWithFrame:  @48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+    dealloc  v16@0:8
+    reloadData  v16@0:8
+    sizeToFit  v16@0:8
+    adjustSubviews  v16@0:8
+    resizeSubviewsWithOldSize:  v32@0:8{CGSize=dd}16
+    getButtonForItem:inGroup:  @28@0:8@16i24
+    buttonForItem:inGroup:withTitle:image:  @44@0:8@16i24@28@36
+    menuItemForItem:inGroup:withTitle:image:  @44@0:8@16i24@28@36
+    popupButtonForGroup:  @24@0:8@16
+    setControl:forIdentifier:inGroup:  v36@0:8@16@24i32
+    updateMenuTitleForGroupAtIndex:  v20@0:8i16
+    drawRect:  v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+    scopeButtonClicked:  v24@0:8@16
+    setSelected:forItem:inGroup:  v32@0:8c16@20i28
+    updateSelectedState:forItem:inGroup:informDelegate:  v36@0:8c16@20i28c32
+    selectedItems  @16@0:8
+    delegate  @16@0:8
+    setDelegate:  v24@0:8@16
+    smartResizeEnabled  c16@0:8
+    setSmartResizeEnabled:  v20@0:8c16
+
+=== MGRecessedPopUpButtonCell : None ===
+  ivars:
+    recessedButton: @"NSButton" @224 align=3 size=8
+  instance methods:
+    initTextCell:pullsDown:  @28@0:8@16c24
+    dealloc  v16@0:8
+    drawTitleWithFrame:inView:  v56@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16@48
+    drawBezelWithFrame:inView:  v56@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16@48
+
+=== AFHTTPRequestOperation : AFURLConnectionOperation ===
+  properties:
+    response  T@"NSHTTPURLResponse",&,D,N
+    hasAcceptableStatusCode  Tc,R
+    hasAcceptableContentType  Tc,R
+    successCallbackQueue  T^{dispatch_queue_s=},N,V_successCallbackQueue
+    failureCallbackQueue  T^{dispatch_queue_s=},N,V_failureCallbackQueue
+    request  T@"NSURLRequest",&,D,N
+    HTTPError  T@"NSError",&,N,V_HTTPError
+    totalContentLength  Tq,V_totalContentLength
+    offsetContentLength  Tq,V_offsetContentLength
+  ivars:
+    _HTTPError: @"NSError" @24 align=3 size=8
+    _successCallbackQueue: ^{dispatch_queue_s=} @32 align=3 size=8
+    _failureCallbackQueue: ^{dispatch_queue_s=} @40 align=3 size=8
+    _totalContentLength: q @48 align=3 size=8
+    _offsetContentLength: q @56 align=3 size=8
+  instance methods:
+    dealloc  v16@0:8
+    error  @16@0:8
+    pause  v16@0:8
+    hasAcceptableStatusCode  c16@0:8
+    hasAcceptableContentType  c16@0:8
+    setSuccessCallbackQueue:  v24@0:8^{dispatch_queue_s=}16
+    setFailureCallbackQueue:  v24@0:8^{dispatch_queue_s=}16
+    setCompletionBlockWithSuccess:failure:  v32@0:8@?16@?24
+    connection:didReceiveResponse:  v32@0:8@16@24
+    HTTPError  @16@0:8
+    setHTTPError:  v24@0:8@16
+    successCallbackQueue  ^{dispatch_queue_s=}16@0:8
+    failureCallbackQueue  ^{dispatch_queue_s=}16@0:8
+    totalContentLength  q16@0:8
+    setTotalContentLength:  v24@0:8q16
+    offsetContentLength  q16@0:8
+    setOffsetContentLength:  v24@0:8q16
+  class methods:
+    acceptableStatusCodes  @16@0:8
+    addAcceptableStatusCodes:  v24@0:8@16
+    acceptableContentTypes  @16@0:8
+    addAcceptableContentTypes:  v24@0:8@16
+    canProcessRequest:  c24@0:8@16
+
+=== HRAdvancedPropertiesWindowController : None ===
+  properties:
+    jsTextView  T@"NSTextView",N,VjsTextView
+    request  T@"Request",N,Vrequest
+  ivars:
+    jsTextView: @"NSTextView" @80 align=3 size=8
+    request: @"Request" @88 align=3 size=8
+  instance methods:
+    initWithWindow:  @24@0:8@16
+    windowDidLoad  v16@0:8
+    ok:  v24@0:8@16
+    importJavascript:  v24@0:8@16
+    request  @16@0:8
+    setRequest:  v24@0:8@16
+    jsTextView  @16@0:8
+    setJsTextView:  v24@0:8@16
+
+
+=== CATEGORIES ===
+
+--- NSString_URLEncode on ? ---
+  instance: encodeForURL  @16@0:8
+  instance: encodeForURLString  @16@0:8
+  instance: encodeForURLReplacingSpacesWithPlus  @16@0:8
+  instance: decodeFromURL  @16@0:8
+
+--- ContentTypeChecks on ? ---
+  instance: isOfContentType:  c24@0:8@16
+  instance: isXML  c16@0:8
+  instance: isHTML  c16@0:8
+  instance: isJavascript  c16@0:8
+  instance: isJSON  c16@0:8
+  instance: isCSS  c16@0:8
+  instance: isImage  c16@0:8
+
+--- JSONKitDeserializing on ? ---
+  instance: objectFromJSONString  @16@0:8
+  instance: objectFromJSONStringWithParseOptions:  @24@0:8Q16
+  instance: objectFromJSONStringWithParseOptions:error:  @32@0:8Q16^@24
+  instance: mutableObjectFromJSONString  @16@0:8
+  instance: mutableObjectFromJSONStringWithParseOptions:  @24@0:8Q16
+  instance: mutableObjectFromJSONStringWithParseOptions:error:  @32@0:8Q16^@24
+
+--- JSONKitDeserializing on ? ---
+  instance: objectFromJSONData  @16@0:8
+  instance: objectFromJSONDataWithParseOptions:  @24@0:8Q16
+  instance: objectFromJSONDataWithParseOptions:error:  @32@0:8Q16^@24
+  instance: mutableObjectFromJSONData  @16@0:8
+  instance: mutableObjectFromJSONDataWithParseOptions:  @24@0:8Q16
+  instance: mutableObjectFromJSONDataWithParseOptions:error:  @32@0:8Q16^@24
+
+--- JSONKitSerializing on ? ---
+  instance: JSONData  @16@0:8
+  instance: JSONDataWithOptions:includeQuotes:error:  @36@0:8Q16c24^@28
+  instance: JSONString  @16@0:8
+  instance: JSONStringWithOptions:includeQuotes:error:  @36@0:8Q16c24^@28
+
+--- JSONKitSerializing on ? ---
+  instance: JSONData  @16@0:8
+  instance: JSONDataWithOptions:error:  @32@0:8Q16^@24
+  instance: JSONDataWithOptions:serializeUnsupportedClassesUsingDelegate:selector:error:  @48@0:8Q16@24:32^@40
+  instance: JSONString  @16@0:8
+  instance: JSONStringWithOptions:error:  @32@0:8Q16^@24
+  instance: JSONStringWithOptions:serializeUnsupportedClassesUsingDelegate:selector:error:  @48@0:8Q16@24:32^@40
+
+--- JSONKitSerializing on ? ---
+  instance: JSONData  @16@0:8
+  instance: JSONDataWithOptions:error:  @32@0:8Q16^@24
+  instance: JSONDataWithOptions:serializeUnsupportedClassesUsingDelegate:selector:error:  @48@0:8Q16@24:32^@40
+  instance: JSONString  @16@0:8
+  instance: JSONStringWithOptions:error:  @32@0:8Q16^@24
+  instance: JSONStringWithOptions:serializeUnsupportedClassesUsingDelegate:selector:error:  @48@0:8Q16@24:32^@40
+
+--- JSONKitSerializingBlockAdditions on ? ---
+  instance: JSONDataWithOptions:serializeUnsupportedClassesUsingBlock:error:  @40@0:8Q16@?24^@32
+  instance: JSONStringWithOptions:serializeUnsupportedClassesUsingBlock:error:  @40@0:8Q16@?24^@32
+
+--- JSONKitSerializingBlockAdditions on ? ---
+  instance: JSONDataWithOptions:serializeUnsupportedClassesUsingBlock:error:  @40@0:8Q16@?24^@32
+  instance: JSONStringWithOptions:serializeUnsupportedClassesUsingBlock:error:  @40@0:8Q16@?24^@32
+
+--- Base64 on ? ---
+  instance: base64EncodedString  @16@0:8
+  instance: base64EncodedStringWithSeparateLines:  @20@0:8c16
+  class: dataFromBase64String:  @24@0:8@16
+
+--- DelocalizeHTTPStatusMessage on ? ---
+  class: messageForStatusCode:  @24@0:8Q16
+
+--- URLQuery on ? ---
+  instance: queryStringValue  @16@0:8
+  class: dictionaryWithQueryString:  @24@0:8@16
+
+=== PROTOCOLS ===
+NSObject NSApplicationDelegate NSCoding NSCopying AFMultipartFormData NSSplitViewDelegate NSURLConnectionDelegate NSURLConnectionDataDelegate GTMFetcherAuthorizationProtocol MGScopeBarDelegate NSWindowDelegate NSControlTextEditingDelegate NSTextFieldDelegate GTMCookieStorageProtocol GTMHTTPFetchHistoryProtocol NSMutableCopying NSFastEnumeration __ARCLiteKeyedSubscripting__ __ARCLiteIndexedSubscripting__
